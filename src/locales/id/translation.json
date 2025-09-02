@@ -1,0 +1,337 @@
+{
+  "login": {
+    "label": {
+      "signIn": "Masuk kedalam sistem",
+      "rememberMe": "Ingat saya",
+      "forgotPass": "Lupa Password",
+      "registerNew": "Pendaftaran Baru"
+    },
+    "button": {
+      "signIn": {
+        "label": "Masuk",
+        "social": "Masuk menggunakan {{what}}"
+      },
+      "signUp": {
+        "label": "Daftar",
+        "social": "Daftar menggunakan {{what}}"
+      },
+      "signOut": "Keluar"
+    }
+  },
+  "register": {
+    "alreadyHave": "Saya sudah mendaftar",
+    "registerNew": "Pendaftaran baru",
+    "label": "Daftar"
+  },
+  "recover": {
+    "forgotYourPassword": "Lupa password kamu? Ini cara mudah mendapatkan kembali password kamu.",
+    "oneStepAway": "Kamu tinggal selangkah lagi mendapatkan password kamu, dapatkan kembali password kamu sekarang.",
+    "changePassword": "Ubah password",
+    "requestNewPassword": "Permintaan password baru"
+  },
+  "main": {
+    "label": {
+      "moreInfo": "Info lebih lanjut",
+      "follow": "Ikuti",
+      "aboutMe": "Tentang saya",
+      "education": "Pendidikan",
+      "location": "Lokasi",
+      "skills": "Keahlian",
+      "notes": "Catatan",
+      "activity": "Aktivitas",
+      "timeline": "Jadwal",
+      "settings": "Pengaturan"
+    }
+  },
+  "header": {
+    "label": {
+      "home": "Awal",
+      "contact": "Hubungi Kami",
+      "profile": "Profil"
+    },
+    "language": {
+      "indonesian": "Indonesian",
+      "english": "English"
+    },
+    "messages": {
+      "ago": "{{quantity}} {{unit}} Ago",
+      "seeAll": "Lihat semua pesan"
+    },
+    "notifications": {
+      "count": "{{quantity}} Notifikasi",
+      "newMessagesCount": "{{quantity}} pesan baru",
+      "friendRequestsCount": "{{quantity}} permintaan pertemanan",
+      "reportsCount": "{{quantity}} Lapaoran baru",
+      "seeAll": "Lihat seluruh notifikasi"
+    },
+    "user": {
+      "profile": "Profil",
+      "followers": "Pengikut",
+      "sales": "Penjualan",
+      "friends": "Teman"
+    }
+  },
+  "menusidebar": {
+    "label": {
+      "dashboard": "Dashboard",
+      "profile": "Profil",
+      "blank": "Kosong",
+      "mainMenu": "Menu Utama",
+      "subMenu": "Sub Menu",
+      "masterdata": "Master Data",
+      "role": "Hak Akses",
+      "relationship": "Relasi",
+      "regional": "Regional",
+      "servicetype": "Jenis Service",
+      "congregations": "Data Jemaat",
+      "congregation": "Jemaat",
+      "service": "Service",
+      "emergency": "Kontak Darurat",
+      "report": "Laporan",
+      "log": "Audit trail",
+      "masteruser": "Manajemen Pengguna",
+      "user": "Pengguna"
+    }
+  },
+  "footer": {
+    "version": "Versi",
+    "copyright": "All rights reserved."
+  },
+  "views": {
+    "user": {
+      "profile": "Profil pengguna",
+      "following": "Mengikuti"
+    }
+  },
+  "measurement": {
+    "quantityUnit": "{{quantity}} {{unit}}"
+  },
+  "pageheader": {
+    "label": {
+      "role":{
+        "view": "Daftar Hak Akses",
+        "add": "Tambah Hak Akses",
+        "edit": "Edit Hak Akses"
+      },
+      "regional":{
+        "view": "Daftar Regional",
+        "add": "Tambah Regional",
+        "edit": "Edit Regional"
+      },
+      "servicetype":{
+        "view": "Daftar Jenis Service",
+        "add": "Tambah Jenis Service",
+        "edit": "Edit Jenis Service"
+      },
+      "relationship":{
+        "view": "Daftar Relasi",
+        "add": "Tambah Relasi",
+        "edit": "Edit Relasi"
+      },
+      "emergency":{
+        "view": "Daftar Kontak Darurat",
+        "add": "Tambah Kontak Darurat",
+        "edit": "Edit Kontak Darurat"
+      },
+      "service":{
+        "view": "Daftar Service Jemaat",
+        "add": "Tambah Service Jemaat",
+        "edit": "Edit Service Jemaat"
+      },
+      "congregation":{
+        "view": "Daftar Jemaat",
+        "add": "Tambah Jemaat",
+        "edit": "Edit Jemaat",
+        "detail": "Detail Data Jemaat"
+      },
+      "log":{
+        "view": "Daftar Aktifitas Pengguna"
+      },
+      "user":{
+        "view": "Daftar Pengguna",
+        "add": "Tambah Pengguna",
+        "edit": "Edit Pengguna"
+      }
+    }
+  },
+  "form": {
+    "label":{
+      "role":{
+        "name": "Hak Akses",
+        "popupheader": "Hapus Hak Akses",
+        "popupbody": "Apakah kamu yakin ingin menghapus data hak akses ini?"
+      },
+      "regional":{
+        "name": "Regional",
+        "description": "Deskripsi",
+        "popupheader": "Hapus Regional",
+        "popupbody": "Apakah kamu yakin ingin menghapus data regional ini?"
+      },
+      "servicetype":{
+        "name": "Jenis Service",
+        "description": "Deskripsi",
+        "popupheader": "Hapus Jenis Service",
+        "popupbody": "Apakah kamu yakin ingin menghapus data Jenis Service ini?"
+      },
+      "relationship":{
+        "name": "Relasi",
+        "popupheader": "Hapus Relasi",
+        "popupbody": "Apakah kamu yakin ingin menghapus data Relasi ini?"
+      },
+      "emergency":{
+        "name": "Nama",
+        "phone": "No Telp/HP",
+        "relationship": "Relasi",
+        "address": "Alamat",
+        "popupheader": "Hapus Kontak Darurat",
+        "popupbody": "Apakah kamu yakin ingin menghapus data Kontak Darurat ini?"
+      },
+      "service":{
+        "servicetype": "Nama Service",
+        "congregation": "Nama Jemaat",
+        "startdate": "Tanggal Mulai",
+        "enddate": "Tanggal Akhir",
+        "church": "Gereja",
+        "pastor": "Nama Pendeta",
+        "additional": "Info Tambahan",
+        "popupheader": "Hapus Service",
+        "popupbody": "Apakah kamu yakin ingin menghapus data Service ini?"
+      },
+      "congregation":{
+        "code": "Kode Anggota",
+        "fullname": "Nama Lengkap",
+        "gender": "Jenis Kelamin",
+        "dateofbirth": "Tanggal Lahir",
+        "placeofbirth": "Tempat Lahir",
+        "regional": "Regional",
+        "address": "Alamat",
+        "ethnic": "Suku",
+        "religion": "Agama",
+        "lasteducation": "Pendidikan Terakhir",
+        "occupation": "Pekerjaan",
+        "dateofdeath": "Tanggal Kematian",
+        "placeofdeath": "Tempat Pemakaman",
+        "maritalstatus": "Status Pernikahan",
+        "homephone": "No Telp Rumah",
+        "mobilephone": "No HP",
+        "email": "Email",
+        "parentcode": "Kode Orang Tua",
+        "parentrelation": "Hubungan Keluarga",
+        "emergencycontact": "Kontak Darurat",
+        "memberstatus": "Status Keanggotaan",
+        "verification": "Verifikasi",
+        "popupheader": "Hapus Jemaat",
+        "popupbody": "Apakah kamu yakin ingin menghapus data Jemaat ini?"
+      },
+      "log":{
+        "fullname": "Nama Lengkap",
+        "email": "Email",
+        "action": "Aksi",
+        "time": "Waktu"
+      },
+      "user":{
+        "name": "Nama",
+        "email": "Email",
+        "phone": "Telepon",
+        "role": "Hak Akses",
+        "password": "Password",
+        "retype": "Ulangi Password"
+      }
+    }
+  },
+  "tableheader": {
+    "role": {
+      "no": "No",
+      "role": "Hak Akses",
+      "action": "Aksi"
+    },
+    "regional": {
+      "no": "No",
+      "regional": "Regional",
+      "description": "Deskripsi",
+      "action": "Aksi"
+    },
+    "servicetype": {
+      "no": "No",
+      "servicetype": "Jenis Service",
+      "description": "Deskripsi",
+      "action": "Aksi"
+    },
+     "relationship": {
+      "no": "No",
+      "relationship": "Relasi",
+      "action": "Aksi"
+    },
+    "emergency": {
+      "no": "No",
+      "name": "Nama",
+      "phone": "No Telepon/HP",
+      "relationship": "Relasi",
+      "address": "Alamat",
+      "action": "Aksi"
+    },
+    "service": {
+      "no": "No",
+      "servicetype": "Nama Service",
+      "congregation": "Nama Jemaat",
+      "startdate": "Tanggal Mulai",
+      "enddate": "Tanggal Akhir",
+      "church": "Gereja",
+      "pastor": "Nama Pendeta",
+      "additional": "Info Tambahan",
+      "action": "Aksi"
+    },
+    "congregation": {
+      "no": "No",
+      "fullname": "Nama Lengkap",
+      "gender": "Jenis Kelamin",
+      "ethnic": "Suku",
+      "religion": "Agama",
+      "homephone": "No Telp Rumah",
+      "mobilephone": "No HP",
+      "email": "Email",
+      "address": "Alamat",
+      "action": "Aksi"
+    },
+    "log": {
+      "no": "No",
+      "fullname": "Nama Lengkap",
+      "email": "Email",
+      "action": "Aksi",
+      "time": "Waktu",
+      "before": "Sebelum",
+      "after": "Setelah"
+    },
+    "user": {
+      "no": "No",
+      "name": "Nama",
+      "email": "Email",
+      "mobile_phone": "HP",
+      "role": "Hak AKses",
+      "action": "Aksi"
+    }
+  },
+  "general": {
+    "label": {
+      "add": "Tambah",
+      "edit": "Edit",
+      "update": "Update",
+      "delete": "Hapus",
+      "view": "Lihat",
+      "save": "Simpan",
+      "back": "Kembali",
+      "yes": "Ya",
+      "no": "Tidak",
+      "close": "Tutup",
+      "download": "Download",
+      "search": "Cari"
+    }
+  },
+  "message":{
+    "role":{
+      "add": "Data hak akses berhasil ditambahkan kedalam sistem",
+      "edit":"Data hak akses berhasil diupdate",
+      "delete":"Data hak akses berhasil dihapus dari sistem"
+    }
+  }
+}

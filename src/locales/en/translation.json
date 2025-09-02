@@ -1,0 +1,334 @@
+{
+  "login": {
+    "label": {
+      "signIn": "Sign in to start your session",
+      "rememberMe": "Remember Me",
+      "forgotPass": "I forgot my password",
+      "registerNew": "Register a new membership"
+    },
+    "button": {
+      "signIn": {
+        "label": "Sign In",
+        "social": "Sign in using {{what}}"
+      },
+      "signUp": {
+        "label": "Sign Up",
+        "social": "Sign up using {{what}}"
+      },
+      "signOut": "Sign Out"
+    }
+  },
+  "register": {
+    "alreadyHave": "I already have a membership",
+    "registerNew": "Register a new membership",
+    "label": "Register"
+  },
+  "recover": {
+    "forgotYourPassword": "You forgot your password? Here you can easily retrieve a new password.",
+    "oneStepAway": "You are only one step a way from your new password, recover your password now.",
+    "changePassword": "Change Password",
+    "requestNewPassword": "Request New Password"
+  },
+  "main": {
+    "label": {
+      "moreInfo": "More info",
+      "follow": "Follow",
+      "aboutMe": "About Me",
+      "education": "Education",
+      "location": "Location",
+      "skills": "Skills",
+      "notes": "Notes",
+      "activity": "Activity",
+      "timeline": "Timeline",
+      "settings": "Settings"
+    }
+  },
+  "header": {
+    "label": {
+      "home": "Home",
+      "contact": "Contact",
+      "profile": "Profile"
+    },
+    "language": {
+      "indonesian": "Indonesian",
+      "english": "English"
+    },
+    "messages": {
+      "ago": "{{quantity}} {{unit}} Ago",
+      "seeAll": "See All Messages"
+    },
+    "notifications": {
+      "count": "{{quantity}} Notifications",
+      "newMessagesCount": "{{quantity}} new messages",
+      "friendRequestsCount": "{{quantity}} friend requests",
+      "reportsCount": "{{quantity}} new reports",
+      "seeAll": "See All Notifications"
+    },
+    "user": {
+      "profile": "Profile",
+      "followers": "Followers",
+      "sales": "Sales",
+      "friends": "Friends"
+    }
+  },
+  "menusidebar": {
+    "label": {
+      "dashboard": "Dashboard",
+      "profile": "Profile",
+      "blank": "Blank",
+      "mainMenu": "Main Menu",
+      "subMenu": "Sub Menu",
+      "masterdata": "Master Data",
+      "role": "Role",
+      "relationship": "Relationship",
+      "regional": "Regional",
+      "servicetype": "Service type",
+      "congregations": "Congregation Data",
+      "congregation": "Congregation",
+      "service": "Service",
+      "emergency": "Emergency Contact",
+      "report": "Report",
+      "log": "Audit trail",
+      "masteruser": "User Management",
+      "user": "User"
+    }
+  },
+  "footer": {
+    "version": "Version",
+    "copyright": "All rights reserved."
+  },
+  "views": {
+    "user": {
+      "profile": "User Profile",
+      "following": "Following"
+    }
+  },
+  "measurement": {
+    "quantityUnit": "{{quantity}} {{unit}}"
+  },
+  "pageheader": {
+    "label": {
+      "role":{
+        "view": "List of roles",
+        "add": "New Role",
+        "edit": "Edit Role"
+      },
+      "regional":{
+        "view": "List of Regionals",
+        "add": "New Regional",
+        "edit": "Edit Regional"
+      },
+      "servicetype":{
+        "view": "List of Service Type",
+        "add": "New Service Type",
+        "edit": "Edit Service Type"
+      },
+      "relatioship":{
+        "view": "List of Relationship",
+        "add": "New Relationship",
+        "edit": "Edit Relationship"
+      },
+      "emergency":{
+        "view": "List of Emergency Contact",
+        "add": "New Emergency Contact",
+        "edit": "Edit Emergency Contact"
+      },
+      "service":{
+        "view": "List of Congregation's Service",
+        "add": "New Congregation's Service",
+        "edit": "Edit Congregation's Service"
+      },
+      "congregation":{
+        "view": "List of Congregation",
+        "add": "New Congregation",
+        "edit": "Edit Congregation",
+        "detail": "Detail of Congregation"
+      },
+      "log":{
+        "view": "List of Audit Trail"
+      },
+      "user":{
+        "view": "List of Users",
+        "add": "New User",
+        "edit": "Edit User"
+      }
+    }
+  },
+  "form": {
+    "label":{
+      "role":{
+        "name": "Role",
+        "popupheader": "Delete Role",
+        "popupbody": "Are you sure want to delete this data role?"
+      },
+      "regional":{
+        "name": "Regional",
+        "popupheader": "Delete Regional",
+        "popupbody": "Are you sure want to delete this data Regional?"
+      },
+      "servicetype":{
+        "name": "Service Type",
+        "popupheader": "Delete Service Type",
+        "popupbody": "Are you sure want to delete this data Service Type?"
+      },
+      "relationship":{
+        "name": "Relationship",
+        "popupheader": "Delete Relationship",
+        "popupbody": "Are you sure want to delete this data Relationship?"
+      },
+      "emergency":{
+        "name": "Name",
+        "phone": "Phone Number",
+        "relationship": "Relationship",
+        "address": "Address",
+        "popupheader": "Delete Emergency Contact",
+        "popupbody": "Are you sure want to delete this data Emergency Contact?"
+      },
+      "service":{
+        "servicetype": "Service Name",
+        "congregation": "Congregation's Name",
+        "startdate": "Start Date",
+        "enddate": "End Date",
+        "church": "Church",
+        "pastor": "Pastor",
+        "additional": "Additional Info",
+        "popupheader": "Delete Service",
+        "popupbody": "Are you sure want to delete this data Service?"
+      },
+      "congregation":{
+        "code": "Member Code",
+        "fullname": "Full Name",
+        "gender": "Gender",
+        "dateofbirth": "Date of birth",
+        "placeofbirth": "Place of birth",
+        "regional": "Regional",
+        "address": "Address",
+        "ethnic": "Ethnic",
+        "religion": "Religion",
+        "lasteducation": "Last Education",
+        "occupation": "Occupation",
+        "dateofdeath": "Date of death",
+        "placeofdeath": "Place of death",
+        "maritalstatus": "Marital Status",
+        "homephone": "Home Phone",
+        "mobilephone": "Mobile Phone",
+        "email": "Email",
+        "parentcode": "Parent Code",
+        "parentrelation": "Parent Relation",
+        "emergencycontact": "Emergency Contact",
+        "memberstatus": "Member Status",
+        "verification": "Verification",
+        "popupheader": "Delete Congregation",
+        "popupbody": "Are you sure want to delete this data Congregation?"
+      },
+      "log":{
+        "fullname": "Full Name",
+        "email": "Email",
+        "action": "Action",
+        "time": "Time"
+      },
+      "user":{
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone/Mobile",
+        "role": "Role",
+        "password": "Password",
+        "retype": "Retype Password"
+      }
+    }
+  },
+  "tableheader": {
+    "role": {
+      "no": "No",
+      "role": "Role",
+      "action": "Action"
+    },
+    "regional": {
+      "no": "No",
+      "regional": "Regional",
+      "description": "Description",
+      "action": "Action"
+    },
+    "servicetype": {
+      "no": "No",
+      "servicetype": "Service Type",
+      "description": "Description",
+      "action": "Action"
+    },
+    "relationship": {
+      "no": "No",
+      "relationship": "Relationship",
+      "action": "Action"
+    },
+    "emergency": {
+      "no": "No",
+      "name": "Name",
+      "phone": "Phone",
+      "relationship": "Relationship",
+      "address": "Address",
+      "action": "Action"
+    },
+    "service": {
+      "no": "No",
+      "servicetype": "Service Name",
+      "congregation": "Congregation's Name",
+      "startdate": "Start Date",
+      "enddate": "End Date",
+      "church": "Church",
+      "pastor": "Pastor",
+      "additional": "Additional Info",
+      "action": "Action"
+    },
+    "congregation": {
+      "no": "No",
+      "fullname": "Full Name",
+      "gender": "Gender",
+      "ethnic": "Ethnic",
+      "religion": "Religion",
+      "homephone": "Home Phone",
+      "mobilephone": "Mobile Phone",
+      "email": "Email",
+      "address": "Address",
+      "action": "Action"
+    },
+    "log": {
+      "no": "No",
+      "fullname": "Full Name",
+      "email": "Email",
+      "before": "Before",
+      "after": "After",
+      "action": "Action",
+      "time": "Time"
+    },
+    "user": {
+      "no": "No",
+      "name": "Name",
+      "email": "Email",
+      "mobile_phone": "Phone",
+      "role": "Role"
+    }
+  },
+  "general": {
+    "label": {
+      "add": "Add",
+      "edit": "Edit",
+      "update": "Update",
+      "delete": "Delete",
+      "view": "View",
+      "save": "Save",
+      "back": "Back",
+      "yes": "Yes",
+      "no": "No",
+      "close": "Close",
+      "download": "Download",
+      "search": "Search"
+    }
+  },
+  "message":{
+    "role":{
+      "add": "Role has been added successfully",
+      "edit":"Role has been updated successfully",
+      "delete":"Role has been deleted successfully"
+    }
+  }
+}
